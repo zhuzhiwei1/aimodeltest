@@ -1,0 +1,11 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.swp
+.env
+.pylintrc
+models/
+AiModel/
+model_save/*
+tmp/*
+AiTestModel/Report/*

@@ -1,0 +1,18 @@
+TEST_ZHIPU: # 测试任务的名字
+  # 测试任务描述
+  description: zhipu glm4 plus 模型的中文能力测试 
+  model: 'glm-4-plus'
+  data_set:
+    - dataset_name: modelscope/clue
+      subset_name: afqmc
+      run_num: 2
+      do_sample: True
+      temperature: 0.8
+    # - name: cmnli
+    #   do_sample: True
+    #   temperature: 0.8
+    # - name: csl
+    #   do_sample: True
+    #   temperature: 1.1
+
+    
